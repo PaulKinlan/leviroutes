@@ -39,8 +39,8 @@
   },
   "homepage": "https://github.com/PaulKinlan/leviroutes#readme",
   "devDependencies": {
-    "jasmine": "^5.1.0",
-    "jsdom": "^23.0.0"
+    "jasmine": "^7.0.0",
+    "jsdom": "^31.0.1"
   },
   "files": [
     "src/",
